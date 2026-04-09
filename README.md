@@ -14,13 +14,13 @@ This issue occurs when:
 ## Solution Overview
 The device must be restored using a computer (Mac or Windows), which erases the device and reinstalls the operating system.
 
-## 💻 Requirements
+## Requirements
 * A Mac or Windows PC
 * Latest version of iTunes (Windows) or Finder (Mac)
 * USB cable
 * Internet connection
 
-## 🔧 Step-by-Step Solution
+## Step-by-Step Solution
 ### 1. Connect iPad to Computer
 * Use a USB cable to connect the iPad to a computer
 

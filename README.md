@@ -80,8 +80,3 @@ The device must be restored using a computer (Mac or Windows), which erases the 
 * Update iTunes or macOS
 * Restart both devices
 * Use another computer if needed
-
-
-## Author
-Patience Mnyapara
-Aspiring IT Support Specialist

@@ -1,4 +1,5 @@
 # it-support-ipad-restore
+
 # iPad Not Available – Full Restore Guide  ## Problem Device locked with "iPad Not Available"  ## Cause Too many incorrect passcode attempts  ## Solution Step-by-step restore process  ## Tools - Mac / iTunes / Finder  ## Outcome Device restored successfully
 
 ## Problem
